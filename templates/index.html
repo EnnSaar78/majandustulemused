@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <title>Esindusõiguse päring</title>
+</head>
+<body>
+    <h1>Esindusõiguse päring Äriregistrist</h1>
+    <form action="/query" method="post">
+        <label for="registrikood">Ettevõtte registrikood:</label>
+        <input type="text" id="registrikood" name="registrikood" required>
+        <button type="submit">Saada päring</button>
+    </form>
+
+    {% if result %}
+    <h2>Tulemused:</h2>
+    <pre>{{ result }}</pre>
+    {% endif %}
+</body>
+</html>
